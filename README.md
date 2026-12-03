@@ -33,7 +33,7 @@ unofficial API: nothing leaves your browser except what Messenger itself sends.
 ## Install (2 minutes)
 
 ```sh
-git clone https://github.com/<owner>/fb-terminal.git
+git clone https://github.com/nguyen-dpk/fb-terminal.git
 ```
 
 1. Open `chrome://extensions`
