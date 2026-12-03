@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "FB Terminal",
+  "version": "1.0.0",
+  "description": "Use facebook.com/messages from a terminal: ls, cd, clear. Photos show as ASCII art.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.fbcdn.net/*"],
+  "action": { "default_title": "FB Terminal on/off (Ctrl+`)" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/messages/*"],
+      "js": ["ascii.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
